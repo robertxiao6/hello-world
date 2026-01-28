@@ -1,0 +1,144 @@
+{
+  "servers": {
+    "uspto": {
+      "name": "uspto",
+      "description": "USPTO patent database with 60+ tools for patent search, prosecution, PTAB, and litigation",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio",
+        "command": "node",
+        "args": ["dist/servers/uspto/index.js"]
+      },
+      "capabilities": {
+        "tools": true
+      },
+      "environment": {
+        "USPTO_API_KEY": "${USPTO_API_KEY}"
+      }
+    },
+    "lens": {
+      "name": "lens",
+      "description": "Lens.org global patent search (697K+ patents across US, EP, WO, CN, JP)",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio",
+        "command": "node",
+        "args": ["dist/servers/lens/index.js"]
+      },
+      "capabilities": {
+        "tools": true
+      },
+      "environment": {
+        "LENS_API_TOKEN": "${LENS_API_TOKEN}"
+      }
+    },
+    "sec": {
+      "name": "sec",
+      "description": "SEC EDGAR filings (10-K, 10-Q, 8-K, insider transactions, XBRL)",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio",
+        "command": "node",
+        "args": ["dist/servers/sec/index.js"]
+      },
+      "capabilities": {
+        "tools": true
+      },
+      "environment": {
+        "SEC_USER_AGENT": "${SEC_USER_AGENT}"
+      }
+    },
+    "courtlistener": {
+      "name": "courtlistener",
+      "description": "CourtListener federal court dockets, opinions, and judges",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio",
+        "command": "node",
+        "args": ["dist/servers/courtlistener/index.js"]
+      },
+      "capabilities": {
+        "tools": true
+      },
+      "environment": {
+        "COURTLISTENER_API_KEY": "${COURTLISTENER_API_KEY}"
+      }
+    },
+    "openalex": {
+      "name": "openalex",
+      "description": "OpenAlex academic paper search (250M+ papers)",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio",
+        "command": "node",
+        "args": ["dist/servers/openalex/index.js"]
+      },
+      "capabilities": {
+        "tools": true
+      },
+      "environment": {
+        "OPENALEX_EMAIL": "${OPENALEX_EMAIL}"
+      }
+    },
+    "federal_register": {
+      "name": "federal_register",
+      "description": "Federal Register for executive orders, regulations, and agency actions",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio",
+        "command": "node",
+        "args": ["dist/servers/federal-register/index.js"]
+      },
+      "capabilities": {
+        "tools": true
+      }
+    },
+    "congress": {
+      "name": "congress",
+      "description": "Congress.gov for bills, resolutions, and committee information",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio",
+        "command": "node",
+        "args": ["dist/servers/congress/index.js"]
+      },
+      "capabilities": {
+        "tools": true
+      },
+      "environment": {
+        "CONGRESS_API_KEY": "${CONGRESS_API_KEY}"
+      }
+    },
+    "microsoft_graph": {
+      "name": "microsoft_graph",
+      "description": "Microsoft Graph for Teams, Outlook, SharePoint, and OneDrive",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio",
+        "command": "node",
+        "args": ["dist/servers/microsoft-graph/index.js"]
+      },
+      "capabilities": {
+        "tools": true
+      },
+      "environment": {
+        "AZURE_CLIENT_ID": "${AZURE_CLIENT_ID}",
+        "AZURE_CLIENT_SECRET": "${AZURE_CLIENT_SECRET}",
+        "AZURE_TENANT_ID": "${AZURE_TENANT_ID}"
+      }
+    },
+    "context": {
+      "name": "context",
+      "description": "Research session management, history, and cross-references",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio",
+        "command": "node",
+        "args": ["dist/servers/context/index.js"]
+      },
+      "capabilities": {
+        "tools": true
+      }
+    }
+  }
+}
